@@ -43,7 +43,7 @@ the solar and charger subsystem.
 
 **Schematic:**
 
-<img src="./media/media/image1.png"
+<img src="./media/media/Solar_Charger_Schematic.png"
 style="width:7.18229in;height:3.12077in" />
 
 Figure 1: Power Selector and Charge Controller Schematic
