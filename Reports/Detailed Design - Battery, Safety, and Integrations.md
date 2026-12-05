@@ -114,7 +114,7 @@ Buildable Schematic
 
 **\*This section is currently unfinished, it shall incorporate the draft of the final build in capstone 2\***
 
-![](Reports/Picture1.png)
+![](./Reports/Picture1.png)
 
 Figure 1: 3D model of Dumfume 12.8V 100Ah battery with dimensions
 
